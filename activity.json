@@ -1,9 +1,9 @@
 {
  "window": {
   "start": "2026-06-01",
-  "end": "2026-11-27"
+  "end": "2026-11-28"
  },
- "conversations_processed": 7630,
+ "conversations_processed": 7637,
  "complete": true,
  "schema": 2,
  "by_rep": {
@@ -14,7 +14,7 @@
      "sms": 0,
      "sms_del": 0,
      "sms_fail": 0,
-     "email": 8814,
+     "email": 8820,
      "call": 0,
      "call_ans": 0,
      "call_secs": 0
@@ -30,12 +30,72 @@
     }
    },
    "by_day": {
+    "2026-11-28": {
+     "m": {
+      "sms": 0,
+      "sms_del": 0,
+      "sms_fail": 0,
+      "email": 2,
+      "call": 0,
+      "call_ans": 0,
+      "call_secs": 0
+     },
+     "a": {
+      "sms": 0,
+      "sms_del": 0,
+      "sms_fail": 0,
+      "email": 0,
+      "call": 0,
+      "call_ans": 0,
+      "call_secs": 0
+     }
+    },
     "2026-11-27": {
      "m": {
       "sms": 0,
       "sms_del": 0,
       "sms_fail": 0,
-      "email": 1,
+      "email": 3,
+      "call": 0,
+      "call_ans": 0,
+      "call_secs": 0
+     },
+     "a": {
+      "sms": 0,
+      "sms_del": 0,
+      "sms_fail": 0,
+      "email": 0,
+      "call": 0,
+      "call_ans": 0,
+      "call_secs": 0
+     }
+    },
+    "2026-11-25": {
+     "m": {
+      "sms": 0,
+      "sms_del": 0,
+      "sms_fail": 0,
+      "email": 7,
+      "call": 0,
+      "call_ans": 0,
+      "call_secs": 0
+     },
+     "a": {
+      "sms": 0,
+      "sms_del": 0,
+      "sms_fail": 0,
+      "email": 0,
+      "call": 0,
+      "call_ans": 0,
+      "call_secs": 0
+     }
+    },
+    "2026-11-22": {
+     "m": {
+      "sms": 0,
+      "sms_del": 0,
+      "sms_fail": 0,
+      "email": 4,
       "call": 0,
       "call_ans": 0,
       "call_secs": 0
@@ -76,26 +136,6 @@
       "sms_del": 0,
       "sms_fail": 0,
       "email": 4,
-      "call": 0,
-      "call_ans": 0,
-      "call_secs": 0
-     },
-     "a": {
-      "sms": 0,
-      "sms_del": 0,
-      "sms_fail": 0,
-      "email": 0,
-      "call": 0,
-      "call_ans": 0,
-      "call_secs": 0
-     }
-    },
-    "2026-11-25": {
-     "m": {
-      "sms": 0,
-      "sms_del": 0,
-      "sms_fail": 0,
-      "email": 6,
       "call": 0,
       "call_ans": 0,
       "call_secs": 0
@@ -391,26 +431,6 @@
      }
     },
     "2026-11-21": {
-     "m": {
-      "sms": 0,
-      "sms_del": 0,
-      "sms_fail": 0,
-      "email": 3,
-      "call": 0,
-      "call_ans": 0,
-      "call_secs": 0
-     },
-     "a": {
-      "sms": 0,
-      "sms_del": 0,
-      "sms_fail": 0,
-      "email": 0,
-      "call": 0,
-      "call_ans": 0,
-      "call_secs": 0
-     }
-    },
-    "2026-11-22": {
      "m": {
       "sms": 0,
       "sms_del": 0,
@@ -3556,13 +3576,13 @@
    "name": "Charity Byars",
    "totals": {
     "m": {
-     "sms": 3057,
-     "sms_del": 2977,
+     "sms": 3064,
+     "sms_del": 2984,
      "sms_fail": 80,
-     "email": 325,
-     "call": 897,
-     "call_ans": 871,
-     "call_secs": 88610
+     "email": 329,
+     "call": 898,
+     "call_ans": 872,
+     "call_secs": 88614
     },
     "a": {
      "sms": 0,
@@ -3575,6 +3595,86 @@
     }
    },
    "by_day": {
+    "2026-11-28": {
+     "m": {
+      "sms": 7,
+      "sms_del": 7,
+      "sms_fail": 0,
+      "email": 4,
+      "call": 1,
+      "call_ans": 1,
+      "call_secs": 4
+     },
+     "a": {
+      "sms": 0,
+      "sms_del": 0,
+      "sms_fail": 0,
+      "email": 0,
+      "call": 0,
+      "call_ans": 0,
+      "call_secs": 0
+     }
+    },
+    "2026-11-21": {
+     "m": {
+      "sms": 25,
+      "sms_del": 25,
+      "sms_fail": 0,
+      "email": 1,
+      "call": 5,
+      "call_ans": 5,
+      "call_secs": 1196
+     },
+     "a": {
+      "sms": 0,
+      "sms_del": 0,
+      "sms_fail": 0,
+      "email": 0,
+      "call": 0,
+      "call_ans": 0,
+      "call_secs": 0
+     }
+    },
+    "2026-11-25": {
+     "m": {
+      "sms": 10,
+      "sms_del": 7,
+      "sms_fail": 3,
+      "email": 0,
+      "call": 1,
+      "call_ans": 0,
+      "call_secs": 0
+     },
+     "a": {
+      "sms": 0,
+      "sms_del": 0,
+      "sms_fail": 0,
+      "email": 0,
+      "call": 0,
+      "call_ans": 0,
+      "call_secs": 0
+     }
+    },
+    "2026-11-24": {
+     "m": {
+      "sms": 11,
+      "sms_del": 7,
+      "sms_fail": 4,
+      "email": 6,
+      "call": 4,
+      "call_ans": 4,
+      "call_secs": 1162
+     },
+     "a": {
+      "sms": 0,
+      "sms_del": 0,
+      "sms_fail": 0,
+      "email": 0,
+      "call": 0,
+      "call_ans": 0,
+      "call_secs": 0
+     }
+    },
     "2026-11-20": {
      "m": {
       "sms": 7,
@@ -3635,26 +3735,6 @@
       "call_secs": 0
      }
     },
-    "2026-11-24": {
-     "m": {
-      "sms": 11,
-      "sms_del": 7,
-      "sms_fail": 4,
-      "email": 6,
-      "call": 4,
-      "call_ans": 4,
-      "call_secs": 1162
-     },
-     "a": {
-      "sms": 0,
-      "sms_del": 0,
-      "sms_fail": 0,
-      "email": 0,
-      "call": 0,
-      "call_ans": 0,
-      "call_secs": 0
-     }
-    },
     "2026-08-29": {
      "m": {
       "sms": 1,
@@ -3704,46 +3784,6 @@
       "call": 14,
       "call_ans": 14,
       "call_secs": 753
-     },
-     "a": {
-      "sms": 0,
-      "sms_del": 0,
-      "sms_fail": 0,
-      "email": 0,
-      "call": 0,
-      "call_ans": 0,
-      "call_secs": 0
-     }
-    },
-    "2026-11-21": {
-     "m": {
-      "sms": 25,
-      "sms_del": 25,
-      "sms_fail": 0,
-      "email": 1,
-      "call": 5,
-      "call_ans": 5,
-      "call_secs": 1196
-     },
-     "a": {
-      "sms": 0,
-      "sms_del": 0,
-      "sms_fail": 0,
-      "email": 0,
-      "call": 0,
-      "call_ans": 0,
-      "call_secs": 0
-     }
-    },
-    "2026-11-25": {
-     "m": {
-      "sms": 10,
-      "sms_del": 7,
-      "sms_fail": 3,
-      "email": 0,
-      "call": 1,
-      "call_ans": 0,
-      "call_secs": 0
      },
      "a": {
       "sms": 0,
@@ -6020,6 +6060,66 @@
     }
    },
    "by_day": {
+    "2026-11-04": {
+     "m": {
+      "sms": 10,
+      "sms_del": 10,
+      "sms_fail": 0,
+      "email": 2,
+      "call": 3,
+      "call_ans": 3,
+      "call_secs": 83
+     },
+     "a": {
+      "sms": 0,
+      "sms_del": 0,
+      "sms_fail": 0,
+      "email": 0,
+      "call": 0,
+      "call_ans": 0,
+      "call_secs": 0
+     }
+    },
+    "2026-11-25": {
+     "m": {
+      "sms": 6,
+      "sms_del": 5,
+      "sms_fail": 1,
+      "email": 0,
+      "call": 4,
+      "call_ans": 3,
+      "call_secs": 308
+     },
+     "a": {
+      "sms": 0,
+      "sms_del": 0,
+      "sms_fail": 0,
+      "email": 0,
+      "call": 0,
+      "call_ans": 0,
+      "call_secs": 0
+     }
+    },
+    "2026-11-24": {
+     "m": {
+      "sms": 5,
+      "sms_del": 4,
+      "sms_fail": 1,
+      "email": 0,
+      "call": 7,
+      "call_ans": 7,
+      "call_secs": 1534
+     },
+     "a": {
+      "sms": 0,
+      "sms_del": 0,
+      "sms_fail": 0,
+      "email": 0,
+      "call": 0,
+      "call_ans": 0,
+      "call_secs": 0
+     }
+    },
     "2026-11-19": {
      "m": {
       "sms": 1,
@@ -6100,26 +6200,6 @@
       "call_secs": 0
      }
     },
-    "2026-11-24": {
-     "m": {
-      "sms": 5,
-      "sms_del": 4,
-      "sms_fail": 1,
-      "email": 0,
-      "call": 7,
-      "call_ans": 7,
-      "call_secs": 1534
-     },
-     "a": {
-      "sms": 0,
-      "sms_del": 0,
-      "sms_fail": 0,
-      "email": 0,
-      "call": 0,
-      "call_ans": 0,
-      "call_secs": 0
-     }
-    },
     "2026-09-10": {
      "m": {
       "sms": 6,
@@ -6149,26 +6229,6 @@
       "call": 8,
       "call_ans": 8,
       "call_secs": 868
-     },
-     "a": {
-      "sms": 0,
-      "sms_del": 0,
-      "sms_fail": 0,
-      "email": 0,
-      "call": 0,
-      "call_ans": 0,
-      "call_secs": 0
-     }
-    },
-    "2026-11-25": {
-     "m": {
-      "sms": 6,
-      "sms_del": 5,
-      "sms_fail": 1,
-      "email": 0,
-      "call": 4,
-      "call_ans": 3,
-      "call_secs": 308
      },
      "a": {
       "sms": 0,
@@ -6249,26 +6309,6 @@
       "call": 8,
       "call_ans": 8,
       "call_secs": 1180
-     },
-     "a": {
-      "sms": 0,
-      "sms_del": 0,
-      "sms_fail": 0,
-      "email": 0,
-      "call": 0,
-      "call_ans": 0,
-      "call_secs": 0
-     }
-    },
-    "2026-11-04": {
-     "m": {
-      "sms": 10,
-      "sms_del": 10,
-      "sms_fail": 0,
-      "email": 2,
-      "call": 3,
-      "call_ans": 3,
-      "call_secs": 83
      },
      "a": {
       "sms": 0,
