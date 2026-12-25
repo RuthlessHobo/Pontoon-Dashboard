@@ -1,9 +1,9 @@
 {
  "window": {
   "start": "2026-06-01",
-  "end": "2026-12-24"
+  "end": "2026-12-25"
  },
- "conversations_processed": 7923,
+ "conversations_processed": 7924,
  "complete": true,
  "schema": 2,
  "by_rep": {
@@ -30,6 +30,26 @@
     }
    },
    "by_day": {
+    "2026-12-15": {
+     "m": {
+      "sms": 0,
+      "sms_del": 0,
+      "sms_fail": 0,
+      "email": 6,
+      "call": 0,
+      "call_ans": 0,
+      "call_secs": 0
+     },
+     "a": {
+      "sms": 0,
+      "sms_del": 0,
+      "sms_fail": 0,
+      "email": 0,
+      "call": 0,
+      "call_ans": 0,
+      "call_secs": 0
+     }
+    },
     "2026-12-24": {
      "m": {
       "sms": 0,
@@ -436,26 +456,6 @@
       "sms_del": 0,
       "sms_fail": 0,
       "email": 50,
-      "call": 0,
-      "call_ans": 0,
-      "call_secs": 0
-     },
-     "a": {
-      "sms": 0,
-      "sms_del": 0,
-      "sms_fail": 0,
-      "email": 0,
-      "call": 0,
-      "call_ans": 0,
-      "call_secs": 0
-     }
-    },
-    "2026-12-15": {
-     "m": {
-      "sms": 0,
-      "sms_del": 0,
-      "sms_fail": 0,
-      "email": 6,
       "call": 0,
       "call_ans": 0,
       "call_secs": 0
@@ -4115,6 +4115,26 @@
     }
    },
    "by_day": {
+    "2026-12-14": {
+     "m": {
+      "sms": 7,
+      "sms_del": 7,
+      "sms_fail": 0,
+      "email": 2,
+      "call": 4,
+      "call_ans": 4,
+      "call_secs": 528
+     },
+     "a": {
+      "sms": 0,
+      "sms_del": 0,
+      "sms_fail": 0,
+      "email": 0,
+      "call": 0,
+      "call_ans": 0,
+      "call_secs": 0
+     }
+    },
     "2026-09-11": {
      "m": {
       "sms": 41,
@@ -4324,26 +4344,6 @@
       "call": 3,
       "call_ans": 3,
       "call_secs": 99
-     },
-     "a": {
-      "sms": 0,
-      "sms_del": 0,
-      "sms_fail": 0,
-      "email": 0,
-      "call": 0,
-      "call_ans": 0,
-      "call_secs": 0
-     }
-    },
-    "2026-12-14": {
-     "m": {
-      "sms": 7,
-      "sms_del": 7,
-      "sms_fail": 0,
-      "email": 2,
-      "call": 4,
-      "call_ans": 4,
-      "call_secs": 528
      },
      "a": {
       "sms": 0,
